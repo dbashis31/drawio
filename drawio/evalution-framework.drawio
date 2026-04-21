@@ -1,0 +1,100 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="pWP9rZMwGtH2LS7B0-JO">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="vqg5Msba58-cRslNSuLH-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="410" width="870" x="-310" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="vqg5Msba58-cRslNSuLH-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#0050ef;strokeColor=#001DBC;fontColor=#ffffff;" value="" vertex="1">
+          <mxGeometry height="100" width="400" x="-290" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="vqg5Msba58-cRslNSuLH-6" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#0050EF;strokeColor=#FFFFFF;strokeWidth=4;" value="&lt;font style=&quot;color: rgb(255, 255, 255);&quot;&gt;G&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="60" x="-280" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="vqg5Msba58-cRslNSuLH-8" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;color: rgb(255, 255, 255);&quot;&gt;&lt;b&gt;Governance Behavior&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="190" x="-240" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="vqg5Msba58-cRslNSuLH-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;div&gt;&lt;font color=&quot;#ffffff&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="-210" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="vqg5Msba58-cRslNSuLH-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;" value="Consent Compliance Rate" vertex="1">
+          <mxGeometry height="20" width="280" x="-200" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="vqg5Msba58-cRslNSuLH-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;" value="Modality Acceptance &amp;amp; Bypass Rates" vertex="1">
+          <mxGeometry height="20" width="280" x="-200" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="vqg5Msba58-cRslNSuLH-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#a0522d;strokeColor=#6D1F00;fontColor=#ffffff;" value="" vertex="1">
+          <mxGeometry height="100" width="400" x="-290" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="vqg5Msba58-cRslNSuLH-18" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#A0522D;strokeColor=#FFFFFF;strokeWidth=4;" value="&lt;font style=&quot;color: rgb(255, 255, 255);&quot;&gt;D&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="60" x="-280" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="vqg5Msba58-cRslNSuLH-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=0" value="&lt;span&gt;&lt;font style=&quot;color: rgb(255, 255, 255);&quot;&gt;&lt;b&gt;Data Quality &amp;amp; Input Validity&lt;span style=&quot;color: rgb(255, 255, 255);&quot;&gt;&amp;nbsp;&amp;nbsp;&lt;/span&gt;&lt;/b&gt;&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="240" x="-240" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="vqg5Msba58-cRslNSuLH-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;" value="Upload Success by Device Type (Low quality vs good )&amp;nbsp;" vertex="1">
+          <mxGeometry height="20" width="300" x="-200" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="vqg5Msba58-cRslNSuLH-21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;" value="Model Reliability Across Demographics" vertex="1">
+          <mxGeometry height="20" width="280" x="-200" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="vqg5Msba58-cRslNSuLH-33" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#7b07b0, #9577a3);strokeColor=#9673a6;" value="" vertex="1">
+          <mxGeometry height="100" width="830" x="-290" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="vqg5Msba58-cRslNSuLH-34" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#7B07B0;strokeColor=#FFFFFF;strokeWidth=4;" value="&lt;font style=&quot;color: rgb(255, 255, 255);&quot;&gt;O&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="60" x="-280" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="vqg5Msba58-cRslNSuLH-35" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;h1 data-section-id=&quot;lid9zk&quot; data-start=&quot;574&quot; data-end=&quot;606&quot; style=&quot;text-align: left;&quot;&gt;&lt;span role=&quot;text&quot;&gt;&lt;strong data-start=&quot;579&quot; data-end=&quot;606&quot;&gt;&lt;font style=&quot;font-size: 12px; color: rgb(255, 255, 255);&quot;&gt;Operational Reliability&lt;/font&gt;&lt;/strong&gt;&lt;/span&gt;&lt;/h1&gt;" vertex="1">
+          <mxGeometry height="20" width="185" x="-227.5" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="vqg5Msba58-cRslNSuLH-36" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;" value="Policy Bypass Rate" vertex="1">
+          <mxGeometry height="20" width="660" x="-190" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="vqg5Msba58-cRslNSuLH-37" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;" value="Response Time &amp;amp; Uptime" vertex="1">
+          <mxGeometry height="20" width="660" x="-190" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="vqg5Msba58-cRslNSuLH-38" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="100" width="400" x="140" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="vqg5Msba58-cRslNSuLH-23" parent="vqg5Msba58-cRslNSuLH-38" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FF8000;strokeColor=#b46504;" value="" vertex="1">
+          <mxGeometry height="100" width="400" as="geometry" />
+        </mxCell>
+        <mxCell id="vqg5Msba58-cRslNSuLH-24" parent="vqg5Msba58-cRslNSuLH-38" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FF8000;strokeColor=#FFFFFF;strokeWidth=4;" value="&lt;font style=&quot;color: rgb(255, 255, 255);&quot;&gt;U&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="60" x="10" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="vqg5Msba58-cRslNSuLH-25" parent="vqg5Msba58-cRslNSuLH-38" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1" value="&lt;h1 data-section-id=&quot;187vnr8&quot; data-start=&quot;347&quot; data-end=&quot;376&quot; style=&quot;text-align: left;&quot;&gt;&lt;span role=&quot;text&quot;&gt;&lt;strong data-start=&quot;352&quot; data-end=&quot;376&quot;&gt;&lt;font style=&quot;font-size: 12px; color: rgb(255, 255, 255);&quot;&gt;Uncertainty Handling&lt;/font&gt;&lt;/strong&gt;&lt;/span&gt;&lt;/h1&gt;" vertex="1">
+          <mxGeometry height="50" width="310" as="geometry" />
+        </mxCell>
+        <mxCell id="vqg5Msba58-cRslNSuLH-26" parent="vqg5Msba58-cRslNSuLH-38" style="rounded=1;whiteSpace=wrap;html=1;align=left;" value="Prediction Confidence &amp;amp; Abstention" vertex="1">
+          <mxGeometry height="20" width="300" x="90" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="vqg5Msba58-cRslNSuLH-27" parent="vqg5Msba58-cRslNSuLH-38" style="rounded=1;whiteSpace=wrap;html=1;align=left;" value="Overconfidence Detection" vertex="1">
+          <mxGeometry height="20" width="280" x="90" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="vqg5Msba58-cRslNSuLH-40" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="100" width="400" x="140" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="vqg5Msba58-cRslNSuLH-28" parent="vqg5Msba58-cRslNSuLH-40" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#9673A6;strokeColor=#9673a6;" value="" vertex="1">
+          <mxGeometry height="100" width="400" as="geometry" />
+        </mxCell>
+        <mxCell id="vqg5Msba58-cRslNSuLH-29" parent="vqg5Msba58-cRslNSuLH-40" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#9673A6;strokeColor=#FFFFFF;strokeWidth=4;" value="&lt;font style=&quot;color: rgb(255, 255, 255);&quot;&gt;C&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="60" x="10" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="vqg5Msba58-cRslNSuLH-30" parent="vqg5Msba58-cRslNSuLH-40" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;h1 data-section-id=&quot;u8j6ld&quot; data-start=&quot;458&quot; data-end=&quot;496&quot; style=&quot;text-align: left;&quot;&gt;&lt;span role=&quot;text&quot;&gt;&lt;strong data-start=&quot;463&quot; data-end=&quot;496&quot;&gt;&lt;font style=&quot;font-size: 12px; color: rgb(255, 255, 255);&quot;&gt;Clinician &amp;amp; Caregiver Utility&lt;/font&gt;&lt;/strong&gt;&lt;/span&gt;&lt;/h1&gt;" vertex="1">
+          <mxGeometry height="30" width="320" x="10" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="vqg5Msba58-cRslNSuLH-31" parent="vqg5Msba58-cRslNSuLH-40" style="rounded=1;whiteSpace=wrap;html=1;align=left;" value="Ease of Understanding &amp;amp; Effort" vertex="1">
+          <mxGeometry height="20" width="300" x="90" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="vqg5Msba58-cRslNSuLH-32" parent="vqg5Msba58-cRslNSuLH-40" style="rounded=1;whiteSpace=wrap;html=1;align=left;" value="Language &amp;amp; Regional Support" vertex="1">
+          <mxGeometry height="20" width="300" x="90" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="vqg5Msba58-cRslNSuLH-41" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;color: rgb(255, 255, 255);&quot;&gt;&lt;b&gt;System Reliability &amp;amp; Performance&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="210" x="-210" y="420" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
